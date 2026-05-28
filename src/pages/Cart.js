@@ -15,11 +15,14 @@ export default function Cart() {
       ) : (
         <>
           {cart.map((item, index) => (
-            <div key={index} style={{ borderBottom: "1px solid #ccc", margin: "1rem 0" }}>
-              <h2>{item.name}</h2>
-              <p>{item.description}</p>
-              <p><strong>${item.price}</strong></p>
-              <button onClick={() => removeFromCart(index)}>Remove</button>
+            <div key={index} className="cart-item">
+              {item.image && <img src={item.image} alt={item.name} />}
+              <div>
+                <h2>{item.name}</h2>
+                <p>{item.description}</p>
+                <p><strong>${item.price}</strong></p>
+                <button onClick={() => removeFromCart(index)}>Remove</button>
+              </div>
             </div>
           ))}
           <h2>Total: ${total}</h2>

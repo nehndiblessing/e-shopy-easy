@@ -1,29 +1,30 @@
 import Hero from "../components/Hero"
 import ProductCard from "../components/ProductCard"
+import products from "../data/products"
 
 export default function Home() {
-  const featured = [
-    { name: "Smartwatch", price: 299, description: "Track fitness and notifications" },
-    { name: "Gaming Console", price: 499, description: "Next-gen gaming experience" },
-    { name: "Wireless Speaker", price: 149, description: "Portable and powerful sound" }
-  ]
+  const featured = products.slice(3, 7)
 
   return (
     <div>
       <Hero />
-      <div style={{ padding: "2rem", textAlign: "center" }}>
-        <h2>Featured Products</h2>
-        <div style={{ display: "flex", justifyContent: "center", flexWrap:"wrap" }}>
+      <section className="page-shell">
+        <div className="section-heading">
+          <p className="eyebrow">Featured collection</p>
+          <h2>New arrivals worth adding to your cart</h2>
+        </div>
+        <div className="product-grid featured-grid">
           {featured.map((item, index) => (
             <ProductCard
               key={index}
               name={item.name}
               price={item.price}
               description={item.description}
+              image={item.image}
             />
           ))}
         </div>
-      </div>
+      </section>
     </div>
   )
 }

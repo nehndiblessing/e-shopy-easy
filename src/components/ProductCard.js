@@ -1,23 +1,28 @@
 import { useState, useContext } from "react"
 import { CartContext } from "../context/CartContext"
 
-export default function ProductCard({ name, price, description }) {
+export default function ProductCard({ name, price, description, image }) {
   const [added, setAdded] = useState(false)
   const { addToCart } = useContext(CartContext)
 
   const handleAdd = () => {
-    addToCart({ name, price, description })
+    addToCart({ name, price, description, image })
     setAdded(true)
   }
 
   return (
     <div className="product-card">
-      <h2>{name}</h2>
-      <p>{description}</p>
-      <p><strong>${price}</strong></p>
-      <button onClick={handleAdd}>
-        {added ? "Added to cart " : "Add to cart"}
-      </button>
+      <img className="product-image" src={image} alt={name} loading="lazy" />
+      <div className="product-card-body">
+        <h2>{name}</h2>
+        <p>{description}</p>
+        <div className="product-card-footer">
+          <strong>${price}</strong>
+          <button onClick={handleAdd}>
+            {added ? "Added" : "Add to cart"}
+          </button>
+        </div>
+      </div>
     </div>
   )
 }

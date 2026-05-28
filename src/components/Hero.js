@@ -2,28 +2,18 @@ import { Link } from "react-router-dom"
 
 export default function Hero() {
   return (
-    <div style={{
-      background: "linear-gradient(to right, #007bff, #00c6ff)",
-      color: "white",
-      padding: "4rem",
-      textAlign: "center"
-    }}>
-      <h1>Welcome to Our Store</h1>
-      <p>Find the best products at unbeatable prices.</p>
-      <Link to="/products">
-        <button style={{
-          marginTop: "1rem",
-          padding: "0.75rem 1.5rem",
-          fontSize: "1rem",
-          backgroundColor: "white",
-          color: "#007bff",
-          border: "none",
-          borderRadius: "4px",
-          cursor: "pointer"
-        }}>
-          Shop Now
-        </button>
-      </Link>
-    </div>
+    <section className="hero">
+      <div className="hero-content">
+        <p className="eyebrow">E-Shop Easy</p>
+        <h1>Smart shopping for refined everyday essentials</h1>
+        <p>
+          Discover quality products across tech, lifestyle, fitness, and home
+          with a clean store built to feel simple and trustworthy.
+        </p>
+        <Link to="/products">
+          <button className="hero-button">Shop Now</button>
+        </Link>
+      </div>
+    </section>
   )
 }
