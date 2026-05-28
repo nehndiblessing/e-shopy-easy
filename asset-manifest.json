@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/e-shopy-easy/static/css/main.08eec917.css",
+    "main.js": "/e-shopy-easy/static/js/main.b6dbc45b.js",
+    "static/media/logo.png": "/e-shopy-easy/static/media/logo.6b6a1ffe6b796d9f590d.png",
+    "index.html": "/e-shopy-easy/index.html",
+    "main.08eec917.css.map": "/e-shopy-easy/static/css/main.08eec917.css.map",
+    "main.b6dbc45b.js.map": "/e-shopy-easy/static/js/main.b6dbc45b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08eec917.css",
+    "static/js/main.b6dbc45b.js"
+  ]
+}
